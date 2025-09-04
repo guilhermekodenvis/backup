@@ -1,0 +1,4 @@
+# backups e zips do WordPress
+Site Sabas/wp-content/ai1wm-backups/
+*.wpress
+*.zip

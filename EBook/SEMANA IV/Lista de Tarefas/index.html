@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de Tarefas</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Lista de Tarefas</h1>
+      <form action="javascript:void(0)" method="post" id="formTask">
+        <div class="input-group">
+          <label for="task">Nova Tarefa: </label>
+          <textarea name="task" id="task"></textarea>
+        </div>
+        <button>Salvar</button>
+      </form>
+      <h1 class="all-tasks-title">Todas as Tarefas</h1>
+      <button id="cleanTasks">Limpar Lista</button>
+      <div class="task-list" id="taskList"></div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
